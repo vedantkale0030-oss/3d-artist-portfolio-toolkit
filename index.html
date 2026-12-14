@@ -2,14 +2,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>3D Artist Portfolio Toolkit</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEDANT — 3D Artist & Visual Designer</title>
+<meta name="description" content="A creative portfolio showcasing 3D art, product visualization and digital design.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#090909;color:#f5f5f5;font-family:Arial,sans-serif}
+nav{height:85px;display:flex;align-items:center;justify-content:space-between;padding:0 9%;border-bottom:1px solid #242424}
+.logo{font-size:22px;font-weight:900;letter-spacing:3px}
+.logo span{color:#d6ff3f}
+nav a{color:#aaa;text-decoration:none;margin-left:28px;font-size:12px;letter-spacing:1px}
+nav a:hover{color:#d6ff3f}
+.hero{min-height:670px;padding:130px 9% 100px;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden}
+.eyebrow{color:#d6ff3f;font-size:11px;letter-spacing:4px;margin-bottom:30px}
+h1{font-size:clamp(60px,10vw,125px);line-height:.92;letter-spacing:-7px;font-weight:900}
+h1 span{color:#d6ff3f}
+.hero p{color:#999;max-width:450px;line-height:1.8;margin-top:35px;font-size:15px}
+.btn{display:inline-block;border:1px solid #d6ff3f;color:#d6ff3f;text-decoration:none;padding:16px 25px;margin-top:35px;font-size:12px;letter-spacing:2px;transition:.3s}
+.btn:hover{background:#d6ff3f;color:#090909}
+.orb{position:absolute;width:370px;height:370px;right:12%;top:23%;border-radius:50%;background:radial-gradient(circle at 30% 25%,#f5f5f5,#929292 15%,#343434 40%,#111 70%);box-shadow:inset -35px -25px 65px #000,0 0 100px #d6ff3f18}
+section{padding:100px 9%}
+.section-label{color:#d6ff3f;font-size:11px;letter-spacing:4px;margin-bottom:20px}
+h2{font-size:clamp(36px,5vw,65px);letter-spacing:-2px;margin-bottom:45px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:25px}
+.project{background:#141414;overflow:hidden;border:1px solid #242424}
+.art{height:320px;display:grid;place-items:center;overflow:hidden}
+.art div{width:170px;height:170px;border-radius:30%;transform:rotate(-25deg);background:linear-gradient(135deg,#f5f5f5,#777,#222);box-shadow:20px 30px 70px #000}
+.art.two{background:radial-gradient(circle,#302e38,#111 70%)}
+.art.two div{border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#aaa 20%,#383838 55%,#111)}
+.art.three{background:radial-gradient(circle,#333b28,#111 75%)}
+.art.three div{border-radius:10px;background:linear-gradient(135deg,#d6ff3f,#657b16,#141414);transform:rotate(35deg)}
+.art.four{background:radial-gradient(circle,#30242b,#111 75%)}
+.art.four div{border-radius:50% 50% 10% 10%;background:linear-gradient(130deg,#f2c2a0,#9d4d52,#25151b)}
+.project-info{padding:25px}
+.project-info small{color:#d6ff3f;letter-spacing:2px}
+.project-info h3{font-size:22px;margin:12px 0}
+.project-info p{color:#888;font-size:13px;line-height:1.7}
+.about{background:#111}
+.about p{max-width:700px;color:#999;line-height:2;font-size:17px}
+.skills{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.skills span{border:1px solid #333;padding:12px 18px;color:#bbb;font-size:12px}
+.contact h2{max-width:700px}
+footer{border-top:1px solid #242424;padding:30px 9%;display:flex;justify-content:space-between;color:#777;font-size:12px}
+@media(max-width:750px){
+nav{padding:0 5%}nav a{margin-left:10px;font-size:10px}
+.hero{padding:100px 6%;min-height:600px}
+h1{letter-spacing:-4px}
+.orb{width:180px;height:180px;right:-35px;top:15%;opacity:.5}
+section{padding:75px 6%}
+.projects{grid-template-columns:1fr}
+.art{height:260px}
+footer{padding:25px 6%;gap:15px;flex-wrap:wrap}
+}
+</style>
 </head>
 <body>
-  <h1>3D Artist Portfolio Toolkit</h1>
-  <p>A free open-source portfolio starter for 3D artists.</p>
-  <h2>Showcase Your Work</h2>
-  <p>Add your 3D artwork and projects here.</p>
+<nav>
+<div class="logo">V<span>.</span>KALE</div>
+<div>
+<a href="#work">WORK</a>
+<a href="#about">ABOUT</a>
+<a href="#contact">CONTACT</a>
+</div>
+</nav>
+
+<header class="hero">
+<div class="orb"></div>
+<div class="eyebrow">3D ARTIST / VISUAL DESIGNER</div>
+<h1>CRAFTING<br>THE <span>UNREAL.</span></h1>
+<p>Exploring the intersection of imagination, design and digital art. Creating visuals that bring ideas to life.</p>
+<a class="btn" href="#work">EXPLORE MY WORK ↗</a>
+</header>
+
+<section id="work">
+<div class="section-label">01 / SELECTED WORK</div>
+<h2>Featured Projects.</h2>
+<div class="projects">
+<div class="project">
+<div class="art"><div></div></div>
+<div class="project-info"><small>01 / 3D ART</small><h3>Abstract Forms</h3><p>Experimental shapes, materials and lighting.</p></div>
+</div>
+<div class="project">
+<div class="art two"><div></div></div>
+<div class="project-info"><small>02 / PRODUCT VISUALIZATION</small><h3>Chrome Studies</h3><p>Exploring reflections and premium materials.</p></div>
+</div>
+<div class="project">
+<div class="art three"><div></div></div>
+<div class="project-info"><small>03 / DIGITAL ART</small><h3>Future Objects</h3><p>A study of futuristic objects and forms.</p></div>
+</div>
+<div class="project">
+<div class="art four"><div></div></div>
+<div class="project-info"><small>04 / CREATIVE DESIGN</small><h3>Visual Experiments</h3><p>Creative explorations through 3D design.</p></div>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="section-label">02 / ABOUT ME</div>
+<h2>Ideas into visuals.</h2>
+<p>I'm Vedant, an aspiring 3D artist and visual creative. I love exploring digital environments, product visualization, creative design and the art of storytelling through visuals. This portfolio is my space to experiment, learn and showcase my creative journey.</p>
+<div class="skills">
+<span>3D ART</span><span>MODELING</span><span>LIGHTING</span><span>TEXTURING</span><span>VISUAL DESIGN</span>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="section-label">03 / GET IN TOUCH</div>
+<h2>Have a project in mind? Let's create something.</h2>
+<a class="btn" href="mailto:YOUR-EMAIL@example.com">CONTACT ME ↗</a>
+</section>
+
+<footer>
+<span>© 2026 VEDANT KALE</span>
+<span>DESIGNED WITH CREATIVITY.</span>
+</footer>
 </body>
 </html>
+
